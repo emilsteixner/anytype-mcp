@@ -56,6 +56,23 @@ Add the following configuration to your MCP client settings after replacing `<YO
   }
 }
 ```
+Opencode:
+
+
+```json
+{
+  "mcpServers": {
+    "anytype": {
+      "type": "local",
+      "command": ["npx", "-y", "@anyproto/anytype-mcp"],
+      "environment": {
+        "OPENAPI_MCP_HEADERS": "{\"Authorization\":\"Bearer <YOUR_API_KEY>\", \"Anytype-Version\":\"2025-11-08\"}"
+      },
+      "enabled": true
+    }
+  }
+}
+```
 
 > **Tip:** After creating an API key in Anytype, you can copy that ready-to-use configuration snippet with your API key already filled in from the API Keys section.
 
